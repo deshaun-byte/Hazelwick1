@@ -1,5 +1,7 @@
 grade = int(input("enter your number between 0-100"))
-if grade >= 90:
+if grade > 95:
+    print("your grade is an A+")
+elif grade >= 90:
     print("your grade is an A")
 elif grade >= 80:
     print("your grade is a B")
